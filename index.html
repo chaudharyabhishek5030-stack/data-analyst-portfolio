@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek Chaudhary | Data Analyst Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #111c32;
+            position: sticky;
+            top: 0;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 70px 10%;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #cbd5e1;
+            margin: 15px 0 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-right: 10px;
+        }
+
+        .btn:hover {
+            background: #0369a1;
+        }
+
+        h2.section-title {
+            color: #38bdf8;
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills span {
+            background: #1e293b;
+            border: 1px solid #334155;
+            padding: 10px 16px;
+            border-radius: 6px;
+        }
+
+        .card h3 {
+            color: #7dd3fc;
+            margin-bottom: 10px;
+        }
+
+        .card a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111c32;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            section {
+                padding: 50px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Abhishek.</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Hi, I'm <span>Abhishek Chaudhary</span></h1>
+    <h2>Aspiring Data Analyst</h2>
+    <p>
+        I am a B.Tech Computer Science student passionate about
+        data analysis, SQL, Microsoft Excel and transforming
+        raw data into meaningful business insights.
+    </p>
+
+    <div>
+        <a class="btn" href="#projects">View My Projects</a>
+        <a class="btn" href="https://github.com/chaudharyabhishek5030-stack">
+            GitHub Profile
+        </a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="card">
+        <p>
+            I am pursuing B.Tech in Computer Science and Engineering
+            from Delhi College of Technology and Management.
+            I am developing my skills in SQL, Excel and data analysis.
+            My goal is to begin my career as a Data Analyst and
+            solve real-world business problems using data.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills">
+        <span>SQL</span>
+        <span>Microsoft Excel</span>
+        <span>Power Query</span>
+        <span>Pivot Tables</span>
+        <span>Data Cleaning</span>
+        <span>Data Visualization</span>
+        <span>Python (Basic)</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="card">
+        <h3>Sales Analysis Dashboard – Excel</h3>
+        <p>
+            An Excel project focused on sales and profit analysis,
+            data cleaning, PivotTables, PivotCharts and business insights.
+        </p>
+        <a href="https://github.com/chaudharyabhishek5030-stack/data-analyst-portfolio/tree/main/Excel-Projects/Sales-Analysis-Dashboard">
+            View Project on GitHub →
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>Orders Analysis – SQL</h3>
+        <p>
+            SQL project demonstrating filtering, aggregation,
+            subqueries, CTEs and window functions.
+        </p>
+        <a href="https://github.com/chaudharyabhishek5030-stack/data-analyst-portfolio/tree/main/SQL-Projects/Orders-Analysis">
+            View Project on GitHub →
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>Currency Converter Web App</h3>
+        <p>
+            A web application for converting currencies.
+        </p>
+        <a href="https://currency-exchange-tawny-three.vercel.app/" target="_blank">
+            View Live Project →
+        </a>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="card">
+        <p>Email: chaudharyabhishek5030@gmail.com</p>
+        <p>
+            GitHub:
+            <a href="https://github.com/chaudharyabhishek5030-stack">
+                Visit My GitHub
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Abhishek Chaudhary | Data Analyst Portfolio</p>
+</footer>
+
+</body>
+</html>

@@ -1,6 +1,7 @@
 
 # Sales Analysis Dashboard – Excel
 
+![Sales Dashboard](dashboard-preview.png)
 ## Project Overview
 This project focuses on analyzing yearly sales data to identify business trends, sales performance, and profit insights using Microsoft Excel.
 

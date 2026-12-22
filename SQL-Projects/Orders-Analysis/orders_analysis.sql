@@ -31,3 +31,30 @@ SELECT CUSTOMER_NAME, SUM(AMOUNT) AS Total_Spending
 FROM ORDERS
 GROUP BY CUSTOMER_NAME
 ORDER BY Total_Spending DESC;
+
+-- 8. Find customers whose spending is above average
+SELECT CUSTOMER_NAME, SUM(AMOUNT) AS Total_Spending
+FROM ORDERS
+GROUP BY CUSTOMER_NAME
+HAVING SUM(AMOUNT) > (
+    SELECT AVG(AMOUNT)
+    FROM ORDERS
+);
+
+-- 9. Rank orders by amount
+SELECT
+    ORDER_ID,
+    CUSTOMER_NAME,
+    AMOUNT,
+    RANK() OVER (ORDER BY AMOUNT DESC) AS Order_Rank
+FROM ORDERS;
+
+-- 10. Find the second-highest order amount
+SELECT MAX(AMOUNT) AS Second_Highest_Amount
+FROM ORDERS
+WHERE AMOUNT < (
+    SELECT MAX(AMOUNT)
+    FROM ORDERS
+);
+
+
